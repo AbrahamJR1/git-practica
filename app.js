@@ -1,2 +1,2 @@
 console.log("Hola Git");
-console.log("Application initialized");
+console.log("Application started successfully");
