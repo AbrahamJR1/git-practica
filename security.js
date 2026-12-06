@@ -1,1 +1,1 @@
-const securityEnabled = true;
+const securityEnabled = true; // Required
